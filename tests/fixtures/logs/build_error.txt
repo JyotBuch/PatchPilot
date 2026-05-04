@@ -1,0 +1,13 @@
+Run python -m build
+* Creating venv isolated environment...
+* Installing packages in isolated environment... (setuptools>=61)
+* Getting build dependencies for sdist...
+* Building sdist...
+##[error]ERROR: Could not build wheels for myapp, which is required to install pyproject.toml projects
+running build_py
+running egg_info
+##[error]SyntaxError: invalid syntax (src/myapp/parser.py, line 42)
+  File "src/myapp/parser.py", line 42
+    def parse_response(data
+                          ^
+SyntaxError: invalid syntax

@@ -1,0 +1,32 @@
+{
+  "action": "completed",
+  "workflow_run": {
+    "id": 9876543210,
+    "name": "CI",
+    "head_sha": "abc123def456abc123def456abc123def456abc1",
+    "head_branch": "main",
+    "conclusion": "failure",
+    "pull_requests": [
+      {
+        "number": 42,
+        "url": "https://api.github.com/repos/octocat/hello-world/pulls/42",
+        "head": {
+          "ref": "feature/my-branch",
+          "sha": "abc123def456abc123def456abc123def456abc1"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "deadbeefdeadbeefdeadbeefdeadbeefdeadbeef"
+        }
+      }
+    ]
+  },
+  "repository": {
+    "id": 123456789,
+    "full_name": "octocat/hello-world",
+    "private": false
+  },
+  "sender": {
+    "login": "octocat"
+  }
+}

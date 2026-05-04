@@ -1,0 +1,20 @@
+Run pytest tests/
+============================= test session starts ==============================
+platform linux -- Python 3.11.0, pytest-7.4.0, pluggy-1.2.0
+rootdir: /home/runner/work/hello-world/hello-world
+collected 3 items
+
+tests/test_math.py::test_add PASSED                                    [ 33%]
+tests/test_math.py::test_subtract PASSED                               [ 66%]
+##[error]tests/test_math.py::test_multiply FAILED                      [100%]
+
+================================== FAILURES ===================================
+__________________________ test_multiply __________________________
+
+    def test_multiply():
+>       assert multiply(2, 2) == 5
+##[error]AssertionError: assert 4 == 5
+E       AssertionError: assert 4 == 5
+
+tests/test_math.py:12: AssertionError
+============================== 1 failed in 0.05s ==============================

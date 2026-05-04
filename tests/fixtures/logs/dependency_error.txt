@@ -1,0 +1,10 @@
+Run pip install -r requirements.txt && python -m pytest
+Collecting httpx==0.28.0
+  Downloading httpx-0.28.0-py3-none-any.whl (76 kB)
+Installing collected packages: httpx
+Successfully installed httpx-0.28.0
+##[error]ModuleNotFoundError: No module named 'pydantic'
+Traceback (most recent call last):
+  File "src/myapp/models.py", line 1, in <module>
+    from pydantic import BaseModel
+##[error]ModuleNotFoundError: No module named 'pydantic'

@@ -1,0 +1,31 @@
+Run pytest tests/
+============================= test session starts ==============================
+platform linux -- Python 3.11.0, pytest-7.4.0, pluggy-1.2.0
+rootdir: /home/runner/work/myapp/myapp
+collected 5 items
+
+tests/test_api.py::test_get_user PASSED                               [ 20%]
+tests/test_api.py::test_create_user PASSED                            [ 40%]
+##[error]tests/test_api.py::test_delete_user FAILED                   [ 60%]
+tests/test_utils.py::test_parse_date PASSED                           [ 80%]
+##[error]tests/test_utils.py::test_format_name FAILED                 [100%]
+
+================================== FAILURES ===================================
+__________________________ test_delete_user ___________________________
+
+    def test_delete_user():
+        resp = client.delete("/users/99")
+>       assert resp.status_code == 204
+##[error]AssertionError: assert 404 == 204
+E       AssertionError: assert 404 == 204
+
+tests/test_api.py:31: AssertionError
+__________________________ test_format_name ___________________________
+
+    def test_format_name():
+>       assert format_name("alice") == "Alice"
+##[error]AssertionError: assert "alice" == "Alice"
+E       AssertionError: assert "alice" == "Alice"
+
+tests/test_utils.py:18: AssertionError
+============================== 2 failed, 3 passed in 0.12s ==============================
